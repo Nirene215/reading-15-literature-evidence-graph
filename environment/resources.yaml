@@ -1,0 +1,63 @@
+schema_version: 1
+skill:
+  name: literature-evidence-graph
+  version: 1.0.0
+  created: '2026-11-25'
+  entrypoint: ../SKILL.md
+runtime:
+  python: '>=3.10'
+  core_dependencies: standard-library
+  pinned_image_paths: []
+  note: 'No platform runtime path or installed package is assumed. Inspect the actual environment before execution.'
+optional_dependencies:
+  - package: pypdf
+    tested_local_version: '6.21.4'
+    purpose: Native PDF text extraction only; unnecessary for supported JSON, text and XML inputs.
+    install_if_needed: 'python -m pip install pypdf==6.21.4'
+    source: https://pypi.org/project/pypdf/6.21.4/
+    license: BSD-3-Clause
+    limitation: 'Not OCR. A PDF without usable text must be reported for OCR or manual review.'
+resources:
+  - path: ../scripts/source_adapter.py
+    purpose: Read actual source files, preserve paragraph identity and produce provenance diagnostics.
+    source: Original implementation for this submission.
+  - path: ../scripts/graph_workflow.py
+    purpose: Validate evidence and graph structure, execute queries and export graph artifacts.
+    source: Original implementation for this submission.
+  - path: ../references/schema.md
+    purpose: Input, graph and query field definitions and supported validation scope.
+    source: Original documentation for this submission.
+  - path: ../references/method.md
+    purpose: Semantic extraction, concept versus instance alignment and evidence review.
+    source: Original documentation for this submission.
+  - path: ../examples/demo-a.json
+    purpose: First synthetic demonstration source; not an official scientific case.
+    source: Original synthetic example.
+  - path: ../examples/demo-b.json
+    purpose: Second synthetic demonstration source; not an official scientific case.
+    source: Original synthetic example.
+  - path: ../examples/make_demo.py
+    purpose: Generate the synthetic demonstration candidate outside the submission resources.
+    source: Original demonstration helper.
+  - path: ../examples/README.md
+    purpose: Demonstration invocation and illustrative output explanation.
+    source: Original documentation for this submission.
+resource_conditions:
+  bundled_paths: Relative to this environment directory.
+  official_materials: Supplied only by the evaluation platform; read their actual manifest and licenses.
+  redistribution: 'No official papers, hidden cases, fixed answers, benchmark results, credentials or third-party binaries are bundled.'
+  local_versions: 'A tested local package version is not a declaration of the platform image.'
+platform_contract:
+  installed_skill: /skills/weekly-skill
+  case_input: /input/case.json
+  work: /app/work
+  output: /app/output
+  result: /app/output/result.json
+  task_file: 'Read the actual task.md path supplied with the case.'
+submission_limits:
+  encoding: UTF-8
+  max_files: 50
+  max_bytes_per_file: 500000
+  max_total_bytes: 2000000
+  symlinks: false
+  binaries: false

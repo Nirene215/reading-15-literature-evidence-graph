@@ -1,0 +1,20 @@
+{
+  "source_id": "demo-a",
+  "title": "SYNTHETIC teaching text A - not a real paper",
+  "authors": ["Fictional Author A"],
+  "license": "Original synthetic teaching material, CC0-1.0",
+  "paragraphs": [
+    {
+      "paragraph_id": "a-p1",
+      "text": "Beam fitting (BF) is a numerical fitting method."
+    },
+    {
+      "paragraph_id": "a-p2",
+      "text": "In Study A, sample Alpha was analyzed using beam fitting at 20 C; its reported score was 0.82 on test set A."
+    },
+    {
+      "paragraph_id": "a-p3",
+      "text": "Study A does not report a direct comparison with Study B."
+    }
+  ]
+}

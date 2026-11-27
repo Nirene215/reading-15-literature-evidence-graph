@@ -1,0 +1,20 @@
+{
+  "source_id": "demo-b",
+  "title": "SYNTHETIC teaching text B - not a real paper",
+  "authors": ["Fictional Author B"],
+  "license": "Original synthetic teaching material, CC0-1.0",
+  "paragraphs": [
+    {
+      "paragraph_id": "b-p1",
+      "text": "The term BF denotes beam fitting, a numerical fitting method."
+    },
+    {
+      "paragraph_id": "b-p2",
+      "text": "In Study B, sample Alpha was analyzed using BF at 40 C; its reported score was 0.76 on test set B."
+    },
+    {
+      "paragraph_id": "b-p3",
+      "text": "Sample Alpha in Study B is a different physical specimen from the sample in Study A. The test sets also differ."
+    }
+  ]
+}
